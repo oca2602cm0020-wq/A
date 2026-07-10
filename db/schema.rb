@@ -15,6 +15,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_06_19_045333) do
     t.datetime "created_at", null: false
     t.string "family_name"
     t.string "first_name"
+    t.string "age"
     t.datetime "updated_at", null: false
   end
 end

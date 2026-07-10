@@ -3,6 +3,7 @@ class CreateUsers < ActiveRecord::Migration[8.1]
     create_table :users do |t|
       t.string :first_name
       t.string :family_name
+      t.string :age
       t.timestamps
     end
   end

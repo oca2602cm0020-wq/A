@@ -5,6 +5,7 @@
   <div>
     <p><strong>名前:</strong> <%= @user_show.first_name %></p>
     <p><strong>苗字:</strong> <%= @user_show.family_name %></p>
+    <p><strong>年齢:</strong> <%= @user_show.age %></p>
   </div>
 
   <%= link_to "編集", edit_user_path(@user_show.id) %> |
